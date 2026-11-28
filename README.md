@@ -47,11 +47,11 @@ MedAtlas is a comprehensive healthcare research platform that bridges the gap be
 ---
 
 ## 🎥This is First version of this project
-You can download and watch the full video demonstration [First Version](https://drive.google.com/file/d/1TjooBmTzaiiJK1bXJ-VMV_oZj2zRDlh3/view?usp=sharing).
+You can download and watch the full video demonstration [First Version](https://drive.google.com/file/d/12YbcI0pEkWhXJMWGq9DLKhQu468npqJp/view?usp=sharing).
 
 
 ## 🎬This is the Second and Final version of the project
-You can download and watch the full video demonstration [Second Version](https://drive.google.com/file/d/1TC5P0bmb2kSjHEPmtpqv_ZfBoW6tAO56/view?usp=sharing).
+You can download and watch the full video demonstration [Second Version](https://drive.google.com/file/d/1xPToXnm1SgdlUTYtmPHEnIHkUE6DFoo0/view?usp=sharing).
 
 ---
 
